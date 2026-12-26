@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Privacy policy · Quiet Skip for YouTube™</title>
+  <meta name="description" content="What Quiet Skip accesses in a YouTube tab, what it saves in your browser and how to remove it.">
+  <link rel="icon" href="hare.svg">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Main">
+      <a class="brand" href="index.html"><img src="hare.svg" alt="">Quiet Skip</a>
+      <a href="index.html#support">Support</a>
+      <a href="privacy.html" aria-current="page">Privacy</a>
+    </nav>
+  </header>
+  <main class="policy">
+    <p class="eyebrow">Quiet Skip for YouTube™ · Version 1.3.1</p>
+    <h1>Privacy policy</h1>
+    <p class="intro">Quiet Skip uses information in your browser to click an available ad Skip button and show you its activity. The extension has no analytics service, advertising service or developer server.</p>
+    <h2>What the extension checks</h2>
+    <p>While Auto-skip is on, Quiet Skip checks changes to page elements to find a visible, enabled Skip button inside a YouTube player. It checks the button’s position and visibility, whether another element covers it, and whether the click reaches the intended control. It also uses player, window and pointer events for these checks.</p>
+    <p>Its page scripts run on top-level pages at youtube.com, www.youtube.com, m.youtube.com, music.youtube.com and www.youtube-nocookie.com/embed/. The extension uses the source site and temporary Chrome tab, frame and document identifiers to validate the request and direct the click to the original document. It does not save these identifiers, the page address, video details or your browsing history.</p>
+    <h2>Why Chrome asks for debugger access</h2>
+    <p>The debugger permission grants broad access across websites. Quiet Skip uses it on the requesting YouTube tab because a player can ignore an ordinary scripted click. The extension checks the target again, sends a browser press and release if it is still available, and disconnects after the attempt. It does not use this permission to inspect network traffic, account credentials or messages.</p>
+    <h2>What stays on your device</h2>
+    <p>Chrome’s local extension storage holds the on/off preference, the local date used for daily counts, daily and lifetime click totals and the most recent response time. The popup reads these values to display your activity. They stay in this Chrome profile across restarts. The extension does not sync them to another device.</p>
+    <p>You can pause Auto-skip from the toolbar. Pausing preserves your settings and statistics. To delete them, open Chrome’s Extensions menu, choose <strong>Manage extensions</strong>, find Quiet Skip and select <strong>Remove</strong>. Chrome clears the extension’s local storage when you remove it.</p>
+    <h2>Sharing and limited use</h2>
+    <p>The extension does not sell user data or send your browsing information, settings or statistics to the publisher or other services. The Skip click is delivered to the YouTube player, which can process that interaction under its own policies.</p>
+    <p>Quiet Skip’s use of information obtained through Google APIs complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/policies">Chrome Web Store User Data Policy</a>, including its Limited Use requirements. The extension uses this information solely for auto-skip and its activity display.</p>
+    <h2>This site and support</h2>
+    <p>These pages use no analytics scripts, tracking pixels or cookies of their own. Visiting this website is separate from running the extension. The hosting provider may keep request logs, including IP addresses, for security. On GitHub Pages, the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a> applies.</p>
+    <p>For questions, use the publisher contact email on Quiet Skip’s Chrome Web Store listing. If you email the publisher, the publisher receives your email address and whatever you include in your message to handle your request. The extension sends no automatic reports. Please omit private browsing information.</p>
+    <p><a href="index.html#support">Return to help and support</a></p>
+  </main>
+  <footer><p>Quiet Skip is independent of Google LLC. YouTube is a trademark of Google LLC. Use of this trademark is subject to Google Permissions.</p></footer>
+</body>
+</html>
